@@ -227,7 +227,10 @@ La salida real está en `evidencias/06_git_graph.txt`. Para publicar:
 ```bash
 gh auth login
 gh repo create suite_redandina_netdevops --public --source=. --remote=origin --push
+git push origin --all
 ```
+
+El último comando publica también las tres ramas para que se vean en **Insights → Network**. Después reemplaza la línea final de este README por la URL del repositorio.
 
 ---
 
