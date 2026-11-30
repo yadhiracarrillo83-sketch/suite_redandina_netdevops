@@ -15,3 +15,65 @@
 2026-11-30 09:55:45 [INFO] Vigilante finalizado: 20 interfaces, 0 reparaciones, 0 inalcanzables
 2026-11-30 09:55:45 [INFO] ETL OK: 5 routers y 15 loopbacks convertidos a inventario_regional.json
 2026-11-30 09:55:46 [INFO] Envio API OK: HTTP 200 a https://httpbin.org/post con 5 routers
+2026-11-30 10:22:47 [INFO] Inicio de aprovisionamiento masivo en modo simulacion
+2026-11-30 10:22:47 [INFO] Aprovisionamiento OK en RTR-CORE-HUARAZ (192.168.1.1): 3 Loopbacks + OSPF area 0
+2026-11-30 10:22:47 [INFO] Aprovisionamiento OK en RTR-SUC-CARAZ (192.168.1.2): 3 Loopbacks + OSPF area 0
+2026-11-30 10:22:47 [INFO] Aprovisionamiento OK en RTR-SUC-CARHUAZ (192.168.1.3): 3 Loopbacks + OSPF area 0
+2026-11-30 10:22:47 [INFO] Aprovisionamiento OK en RTR-SUC-YUNGAY (192.168.1.4): 3 Loopbacks + OSPF area 0
+2026-11-30 10:22:47 [INFO] Aprovisionamiento OK en RTR-SUC-CHIMBOTE (192.168.1.5): 3 Loopbacks + OSPF area 0
+2026-11-30 10:22:47 [INFO] Fin de aprovisionamiento: 5/5 routers OK, 15 Loopbacks configuradas
+2026-11-30 10:22:48 [INFO] Inicio de respaldo masivo (anio 2026)
+2026-11-30 10:22:48 [INFO] Backup OK RTR-CORE-HUARAZ: running_RTR-CORE-HUARAZ_2026.txt y rutas_RTR-CORE-HUARAZ_2026.txt
+2026-11-30 10:22:48 [INFO] Backup OK RTR-SUC-CARAZ: running_RTR-SUC-CARAZ_2026.txt y rutas_RTR-SUC-CARAZ_2026.txt
+2026-11-30 10:22:48 [INFO] Backup OK RTR-SUC-CARHUAZ: running_RTR-SUC-CARHUAZ_2026.txt y rutas_RTR-SUC-CARHUAZ_2026.txt
+2026-11-30 10:22:48 [INFO] Backup OK RTR-SUC-YUNGAY: running_RTR-SUC-YUNGAY_2026.txt y rutas_RTR-SUC-YUNGAY_2026.txt
+2026-11-30 10:22:48 [INFO] Backup OK RTR-SUC-CHIMBOTE: running_RTR-SUC-CHIMBOTE_2026.txt y rutas_RTR-SUC-CHIMBOTE_2026.txt
+2026-11-30 10:22:48 [INFO] Fin de respaldo: 10 archivos generados
+2026-11-30 10:22:49 [INFO] Fallas simuladas inyectadas para prueba de estres
+2026-11-30 10:22:49 [INFO] Vigilante NOC iniciado
+2026-11-30 10:22:49 [INFO] Ronda 1/1 de auditoria iniciada
+2026-11-30 10:22:49 [REPARACION] Trigger 1: RTR-SUC-CARAZ Loopback20 en estado administratively down; ejecutando no shutdown
+2026-11-30 10:22:49 [REPARACION] Reparacion exitosa: RTR-SUC-CARAZ Loopback20 ahora up/up
+2026-11-30 10:22:49 [ALERTA] Router inalcanzable: RTR-SUC-YUNGAY (192.168.1.4): TCP connection to device failed. Host 192.168.1.4 (RTR-SUC-YUNGAY) is unreachable (simulacion).
+2026-11-30 10:22:49 [ALERTA] Trigger 2: ALERTA CRITICA, RTR-CORE-HUARAZ solo tiene 3/4 vecinos OSPF FULL
+2026-11-30 10:22:49 [INFO] Ronda 1 finalizada: 16 interfaces auditadas, 1 reparadas, 1 inalcanzables
+2026-11-30 10:22:49 [INFO] Vigilante finalizado: 16 interfaces, 1 reparaciones, 1 inalcanzables
+2026-11-30 10:22:50 [INFO] Entorno simulado restaurado por el operador
+2026-11-30 10:22:50 [INFO] Vigilante NOC iniciado
+2026-11-30 10:22:50 [INFO] Ronda 1/1 de auditoria iniciada
+2026-11-30 10:22:50 [INFO] Trigger 2: vecindad OSPF completa en RTR-CORE-HUARAZ (4/4)
+2026-11-30 10:22:50 [INFO] Ronda 1 finalizada: 20 interfaces auditadas, 0 reparadas, 0 inalcanzables
+2026-11-30 10:22:50 [INFO] Vigilante finalizado: 20 interfaces, 0 reparaciones, 0 inalcanzables
+2026-11-30 10:22:50 [INFO] ETL OK: 5 routers y 15 loopbacks convertidos a inventario_regional.json
+2026-11-30 10:22:52 [INFO] Envio API OK: HTTP 200 a https://httpbin.org/post con 5 routers
+2026-11-30 10:27:22 [INFO] Inicio de aprovisionamiento masivo en modo simulacion
+2026-11-30 10:27:22 [INFO] Aprovisionamiento OK en RTR-CORE-HUARAZ (192.168.1.1): 3 Loopbacks + OSPF area 0
+2026-11-30 10:27:22 [INFO] Aprovisionamiento OK en RTR-SUC-CARAZ (192.168.1.2): 3 Loopbacks + OSPF area 0
+2026-11-30 10:27:22 [INFO] Aprovisionamiento OK en RTR-SUC-CARHUAZ (192.168.1.3): 3 Loopbacks + OSPF area 0
+2026-11-30 10:27:22 [INFO] Aprovisionamiento OK en RTR-SUC-YUNGAY (192.168.1.4): 3 Loopbacks + OSPF area 0
+2026-11-30 10:27:22 [INFO] Aprovisionamiento OK en RTR-SUC-CHIMBOTE (192.168.1.5): 3 Loopbacks + OSPF area 0
+2026-11-30 10:27:22 [INFO] Fin de aprovisionamiento: 5/5 routers OK, 15 Loopbacks configuradas
+2026-11-30 10:28:13 [INFO] Inicio de respaldo masivo (anio 2026)
+2026-11-30 10:28:13 [INFO] Backup OK RTR-CORE-HUARAZ: running_RTR-CORE-HUARAZ_2026.txt y rutas_RTR-CORE-HUARAZ_2026.txt
+2026-11-30 10:28:13 [INFO] Backup OK RTR-SUC-CARAZ: running_RTR-SUC-CARAZ_2026.txt y rutas_RTR-SUC-CARAZ_2026.txt
+2026-11-30 10:28:13 [INFO] Backup OK RTR-SUC-CARHUAZ: running_RTR-SUC-CARHUAZ_2026.txt y rutas_RTR-SUC-CARHUAZ_2026.txt
+2026-11-30 10:28:13 [INFO] Backup OK RTR-SUC-YUNGAY: running_RTR-SUC-YUNGAY_2026.txt y rutas_RTR-SUC-YUNGAY_2026.txt
+2026-11-30 10:28:13 [INFO] Backup OK RTR-SUC-CHIMBOTE: running_RTR-SUC-CHIMBOTE_2026.txt y rutas_RTR-SUC-CHIMBOTE_2026.txt
+2026-11-30 10:28:13 [INFO] Fin de respaldo: 10 archivos generados
+2026-11-30 10:28:51 [INFO] Fallas simuladas inyectadas para prueba de estres
+2026-11-30 10:28:51 [INFO] Vigilante NOC iniciado
+2026-11-30 10:28:51 [INFO] Ronda 1/1 de auditoria iniciada
+2026-11-30 10:28:51 [REPARACION] Trigger 1: RTR-SUC-CARAZ Loopback20 en estado administratively down; ejecutando no shutdown
+2026-11-30 10:28:51 [REPARACION] Reparacion exitosa: RTR-SUC-CARAZ Loopback20 ahora up/up
+2026-11-30 10:28:51 [ALERTA] Router inalcanzable: RTR-SUC-YUNGAY (192.168.1.4): TCP connection to device failed. Host 192.168.1.4 (RTR-SUC-YUNGAY) is unreachable (simulacion).
+2026-11-30 10:28:51 [ALERTA] Trigger 2: ALERTA CRITICA, RTR-CORE-HUARAZ solo tiene 3/4 vecinos OSPF FULL
+2026-11-30 10:28:51 [INFO] Ronda 1 finalizada: 16 interfaces auditadas, 1 reparadas, 1 inalcanzables
+2026-11-30 10:28:51 [INFO] Vigilante finalizado: 16 interfaces, 1 reparaciones, 1 inalcanzables
+2026-11-30 10:29:23 [INFO] Entorno simulado restaurado por el operador
+2026-11-30 10:29:23 [INFO] Vigilante NOC iniciado
+2026-11-30 10:29:23 [INFO] Ronda 1/1 de auditoria iniciada
+2026-11-30 10:29:23 [INFO] Trigger 2: vecindad OSPF completa en RTR-CORE-HUARAZ (4/4)
+2026-11-30 10:29:23 [INFO] Ronda 1 finalizada: 20 interfaces auditadas, 0 reparadas, 0 inalcanzables
+2026-11-30 10:29:23 [INFO] Vigilante finalizado: 20 interfaces, 0 reparaciones, 0 inalcanzables
+2026-11-30 10:29:49 [INFO] ETL OK: 5 routers y 15 loopbacks convertidos a inventario_regional.json
+2026-11-30 10:30:20 [INFO] Envio API OK: HTTP 200 a https://httpbin.org/post con 5 routers
