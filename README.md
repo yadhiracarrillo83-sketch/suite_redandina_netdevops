@@ -222,7 +222,11 @@ main
 git log --oneline --graph --all --decorate
 ```
 
-La salida real está en `evidencias/06_git_graph.txt`. Para publicar:
+La salida real está en `evidencias/06_git_graph.txt`. El repositorio está publicado en:
+
+**https://github.com/yadhiracarrillo83-sketch/suite_redandina_netdevops**
+
+Para replicar la publicación desde cero:
 
 ```bash
 gh auth login
@@ -230,7 +234,7 @@ gh repo create suite_redandina_netdevops --public --source=. --remote=origin --p
 git push origin --all
 ```
 
-El último comando publica también las tres ramas para que se vean en **Insights → Network**. Después reemplaza la línea final de este README por la URL del repositorio.
+El último comando publica también las tres ramas para que se vean en **Insights → Network**.
 
 ---
 
@@ -269,10 +273,10 @@ La guía paso a paso está en [`gns3/GUIA_GNS3.md`](gns3/GUIA_GNS3.md). Incluye 
 
 - No hay imágenes Cisco IOS instaladas en GNS3 en este equipo, por lo que la topología real no puede arrancar. El proyecto GNS3 queda documentado y con plantillas listas para cuando se agreguen las imágenes.
 - El modo simulación reproduce las salidas de IOS (`show ip interface brief`, `show ip ospf neighbor`, `show running-config`, `show ip route`) y mantiene estado en `.sim/estado.json`; no sustituye la validación en routers reales.
-- El repositorio de GitHub requiere autenticación de la cuenta (`gh auth login`).
+- El repositorio está publicado con la cuenta `yadhiracarrillo83-sketch`; `gh` quedó autenticado en este equipo.
 
 ---
 
-**Repositorio GitHub:** _pendiente de publicar_
+**Repositorio GitHub:** https://github.com/yadhiracarrillo83-sketch/suite_redandina_netdevops
 
 **Curso:** Automatización de Redes — Examen Final 2026
