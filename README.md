@@ -59,6 +59,7 @@ suite_redandina_netdevops/
 │   ├── 03_vigilante_triggers.py
 │   ├── 04_etl_inventario.py
 │   └── 05_enviar_reporte_api.py
+├── run.cmd                      # lanzador de Python para Windows
 ├── .env                         # secretos locales (IGNORADO por Git)
 ├── .env.example                 # plantilla sin valores reales
 ├── .gitignore
@@ -83,6 +84,14 @@ source .venv/bin/activate
 
 pip install -r requirements.txt
 ```
+
+> En Windows, si `python` no está en PATH o abre Microsoft Store, usa el lanzador incluido:
+>
+> ```powershell
+> .\run.cmd scripts\01_aprovisionar_red.py
+> ```
+>
+> `run.cmd` busca `.venv`, una instalación de Python 3.12/3.11 o el lanzador `py`.
 
 En el contenedor Linux de GNS3 también se puede instalar directo:
 
