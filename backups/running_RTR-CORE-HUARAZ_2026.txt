@@ -1,0 +1,63 @@
+Building configuration...
+
+Current configuration : 2280 bytes
+!
+! Last configuration change at 09:55:43 UTC Mon Nov 30 2026
+!
+version 15.2
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname RTR-CORE-HUARAZ
+!
+boot-start-marker
+boot-end-marker
+!
+enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeBm.
+username admin privilege 15 secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeBm.
+!
+no aaa new-model
+!
+ip domain-name redandina.local
+ip ssh version 2
+!
+interface FastEthernet0/0
+ no ip address
+ shutdown
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1
+ description Enlace de gestion - Red-Andina
+ ip address 192.168.1.1 255.255.255.0
+ duplex auto
+ speed auto
+!
+interface Loopback10
+ description Gestion - Sede Huaraz
+ ip address 10.1.10.1 255.255.255.255
+!
+interface Loopback20
+ description Clientes - Sede Huaraz
+ ip address 10.1.20.1 255.255.255.255
+!
+interface Loopback30
+ description Servicios - Sede Huaraz
+ ip address 10.1.30.1 255.255.255.255
+!
+router ospf 1
+ router-id 10.1.10.1
+ network 192.168.1.0 0.0.0.255 area 0
+ network 10.1.10.1 0.0.0.0 area 0
+ network 10.1.20.1 0.0.0.0 area 0
+ network 10.1.30.1 0.0.0.0 area 0
+!
+ip classless
+!
+line con 0
+line vty 0 4
+ login local
+ transport input ssh
+!
+end
