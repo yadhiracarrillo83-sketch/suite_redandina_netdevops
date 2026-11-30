@@ -24,6 +24,7 @@ PLANTILLA_ROUTER = """! ========================================================
 enable
 configure terminal
 hostname {hostname}
+enable secret {secreto}
 no ip domain-lookup
 ip domain-name redandina.local
 crypto key generate rsa modulus 1024
