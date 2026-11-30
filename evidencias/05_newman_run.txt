@@ -1,0 +1,44 @@
+﻿newman
+
+RedAndina_NOC_Collection
+
+→ 01 - GET Consulta de estado de sede
+  GET https://httpbin.org/get?sede=Huaraz&router=RTR-CORE-HUARAZ [200 OK, 838B, 361ms]
+  √  HTTP 200 OK
+  √  Bearer Token enviado
+  √  Sede Huaraz en la respuesta
+  √  Router Core en la respuesta
+
+→ 02 - POST Registro de inventario
+  POST https://httpbin.org/post [200 OK, 3.07kB, 103ms]
+  √  HTTP 200 OK
+  √  Bearer Token enviado
+  √  Inventario de 5 routers recibido
+  √  15 loopbacks en el inventario
+
+→ 03 - PUT Actualizacion de estado de enlace
+  PUT https://httpbin.org/put [200 OK, 990B, 102ms]
+  √  HTTP 200 OK
+  √  Bearer Token enviado
+  √  Interfaz Loopback10
+  √  Estado ACTIVO
+
+┌─────────────────────────┬─────────────────────┬────────────────────┐
+│                         │            executed │             failed │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│              iterations │                   1 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│                requests │                   3 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│            test-scripts │                   3 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│      prerequest-scripts │                   0 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│              assertions │                  12 │                  0 │
+├─────────────────────────┴─────────────────────┴────────────────────┤
+│ total run duration: 769ms                                          │
+├────────────────────────────────────────────────────────────────────┤
+│ total data received: 3.98kB (approx)                               │
+├────────────────────────────────────────────────────────────────────┤
+│ average response time: 188ms [min: 102ms, max: 361ms, s.d.: 121ms] │
+└────────────────────────────────────────────────────────────────────┘
