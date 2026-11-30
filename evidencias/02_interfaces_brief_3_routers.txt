@@ -1,0 +1,27 @@
+RED-ANDINA TELECOM - EVIDENCIA 2
+show ip interface brief en 3 routers: Loopback10/20/30 creadas por Python
+Generado: 2026-11-30 09:59:32
+
+$ RTR-CORE-HUARAZ# show ip interface brief
+
+Interface              IP-Address      OK? Method Status                Protocol
+FastEthernet0/1        192.168.1.1     YES NVRAM  up                    up
+Loopback10             10.1.10.1       YES manual up                    up
+Loopback20             10.1.20.1       YES manual up                    up
+Loopback30             10.1.30.1       YES manual up                    up
+
+$ RTR-SUC-CARAZ# show ip interface brief
+
+Interface              IP-Address      OK? Method Status                Protocol
+FastEthernet0/1        192.168.1.2     YES NVRAM  up                    up
+Loopback10             10.2.10.1       YES manual up                    up
+Loopback20             10.2.20.1       YES manual up                    up
+Loopback30             10.2.30.1       YES manual up                    up
+
+$ RTR-SUC-CHIMBOTE# show ip interface brief
+
+Interface              IP-Address      OK? Method Status                Protocol
+FastEthernet0/1        192.168.1.5     YES NVRAM  up                    up
+Loopback10             10.5.10.1       YES manual up                    up
+Loopback20             10.5.20.1       YES manual up                    up
+Loopback30             10.5.30.1       YES manual up                    up

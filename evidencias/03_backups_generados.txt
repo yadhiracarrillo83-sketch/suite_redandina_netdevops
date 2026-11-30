@@ -1,0 +1,57 @@
+RED-ANDINA TELECOM - EVIDENCIA 3
+Carpeta backups/ con 10 archivos generados automaticamente
+Generado: 2026-11-30 09:59:32
+
+$ ls -lh backups/
+Archivo                                       Bytes
+----------------------------------------------------
+running_RTR-CORE-HUARAZ_2026.txt               1320
+running_RTR-SUC-CARAZ_2026.txt                 1315
+running_RTR-SUC-CARHUAZ_2026.txt               1323
+running_RTR-SUC-CHIMBOTE_2026.txt              1327
+running_RTR-SUC-YUNGAY_2026.txt                1319
+rutas_RTR-CORE-HUARAZ_2026.txt                 1894
+rutas_RTR-SUC-CARAZ_2026.txt                   1894
+rutas_RTR-SUC-CARHUAZ_2026.txt                 1894
+rutas_RTR-SUC-CHIMBOTE_2026.txt                1894
+rutas_RTR-SUC-YUNGAY_2026.txt                  1894
+
+----------------------------------------------------
+TOTAL: 10 archivos
+
+$ head -n 34 running_RTR-CORE-HUARAZ_2026.txt
+
+Building configuration...
+
+Current configuration : 2280 bytes
+!
+! Last configuration change at 09:55:43 UTC Mon Nov 30 2026
+!
+version 15.2
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname RTR-CORE-HUARAZ
+!
+boot-start-marker
+boot-end-marker
+!
+enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeBm.
+username admin privilege 15 secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeBm.
+!
+no aaa new-model
+!
+ip domain-name redandina.local
+ip ssh version 2
+!
+interface FastEthernet0/0
+ no ip address
+ shutdown
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1
+ description Enlace de gestion - Red-Andina
+ ip address 192.168.1.1 255.255.255.0
+ duplex auto
