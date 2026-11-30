@@ -1,0 +1,17 @@
+﻿*   67c1b30 (HEAD -> main) merge: fase 5 ETL, API y Postman
+|\  
+| * 2b09bf0 (feature/api-datos) feat(api): ETL XML a JSON, envio Bearer y coleccion Postman con 3 pruebas
+|/  
+*   a76eb26 merge: fase 4 vigilante y triggers
+|\  
+| * 521fd0f (feature/triggers-monitoreo) feat(noc): vigilante con triggers de interfaces y OSPF, bitacora y estres
+|/  
+*   50164af merge: fase 3 aprovisionamiento y respaldos
+|\  
+| * 729db75 (feature/aprovisionamiento-backups) feat(backups): aprovisionamiento de 15 loopbacks, OSPF y 10 respaldos
+|/  
+* 0fac06a chore: estructura base, README, OWASP y modulos compartidos
+  feature/api-datos                 2b09bf0 feat(api): ETL XML a JSON, envio Bearer y coleccion Postman con 3 pruebas
+  feature/aprovisionamiento-backups 729db75 feat(backups): aprovisionamiento de 15 loopbacks, OSPF y 10 respaldos
+  feature/triggers-monitoreo        521fd0f feat(noc): vigilante con triggers de interfaces y OSPF, bitacora y estres
+* main                              67c1b30 merge: fase 5 ETL, API y Postman
