@@ -1,0 +1,17 @@
+2026-11-30 09:55:44 [INFO] Fallas simuladas inyectadas para prueba de estres
+2026-11-30 09:55:44 [INFO] Vigilante NOC iniciado
+2026-11-30 09:55:44 [INFO] Ronda 1/1 de auditoria iniciada
+2026-11-30 09:55:44 [REPARACION] Trigger 1: RTR-SUC-CARAZ Loopback20 en estado administratively down; ejecutando no shutdown
+2026-11-30 09:55:44 [REPARACION] Reparacion exitosa: RTR-SUC-CARAZ Loopback20 ahora up/up
+2026-11-30 09:55:44 [ALERTA] Router inalcanzable: RTR-SUC-YUNGAY (192.168.1.4): TCP connection to device failed. Host 192.168.1.4 (RTR-SUC-YUNGAY) is unreachable (simulacion).
+2026-11-30 09:55:44 [ALERTA] Trigger 2: ALERTA CRITICA, RTR-CORE-HUARAZ solo tiene 3/4 vecinos OSPF FULL
+2026-11-30 09:55:44 [INFO] Ronda 1 finalizada: 16 interfaces auditadas, 1 reparadas, 1 inalcanzables
+2026-11-30 09:55:44 [INFO] Vigilante finalizado: 16 interfaces, 1 reparaciones, 1 inalcanzables
+2026-11-30 09:55:45 [INFO] Entorno simulado restaurado por el operador
+2026-11-30 09:55:45 [INFO] Vigilante NOC iniciado
+2026-11-30 09:55:45 [INFO] Ronda 1/1 de auditoria iniciada
+2026-11-30 09:55:45 [INFO] Trigger 2: vecindad OSPF completa en RTR-CORE-HUARAZ (4/4)
+2026-11-30 09:55:45 [INFO] Ronda 1 finalizada: 20 interfaces auditadas, 0 reparadas, 0 inalcanzables
+2026-11-30 09:55:45 [INFO] Vigilante finalizado: 20 interfaces, 0 reparaciones, 0 inalcanzables
+2026-11-30 09:55:45 [INFO] ETL OK: 5 routers y 15 loopbacks convertidos a inventario_regional.json
+2026-11-30 09:55:46 [INFO] Envio API OK: HTTP 200 a https://httpbin.org/post con 5 routers
