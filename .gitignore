@@ -1,0 +1,29 @@
+# Secretos (OWASP A02/A05): nunca versionar .env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Logs temporales (la bitacora auditoria_noc.log si se versiona)
+*.log
+!logs/auditoria_noc.log
+
+# Estado del simulador, configuraciones generadas y herramientas locales
+.sim/
+gns3/configs_generados/
+.tools/
+
+# Editores / sistema
+.vscode/
+.idea/
+*.bak
+Thumbs.db
+.DS_Store
