@@ -61,7 +61,7 @@ RedAndina_NOC_Collection
  [OK] HTTP 200 OK
  Content-Type: application/json
  httpbin url : https://httpbin.org/post
- Authorization recibido: Bearer Bearer_RedAndina_2026_Sec
+ Authorization recibido: Bearer [REDACTADO]
  Routers recibidos: 5
 2026-11-30 09:55:46 [INFO] Envio API OK: HTTP 200 a https://httpbin.org/post con 5 routers
 

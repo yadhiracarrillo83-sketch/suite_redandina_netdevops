@@ -10,7 +10,7 @@
     },
     {
       "key": "api_token",
-      "value": "Bearer_RedAndina_2026_Sec",
+      "value": "COLOCA_AQUI_TU_TOKEN",
       "type": "secret",
       "enabled": true
     }

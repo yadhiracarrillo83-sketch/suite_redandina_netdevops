@@ -203,7 +203,7 @@ La colección **RedAndina_NOC_Collection** contiene 3 peticiones con tests autom
 | 2 | POST | `{{base_url}}/post` | `inventario_regional.json` (raw JSON) |
 | 3 | PUT | `{{base_url}}/put` | `{"interfaz":"Loopback10","estado":"ACTIVO"}` |
 
-Selecciona el environment **RedAndina_NOC_Environment** y ejecuta la colección completa. Las 3 respuestas deben ser **200 OK**.
+Selecciona el environment **RedAndina_NOC_Environment**, asigna a `api_token` el valor de `API_TOKEN` de tu `.env` y ejecuta la colección completa. Las 3 respuestas deben ser **200 OK**. El environment versionado no contiene el token real y las evidencias lo muestran redactado.
 
 ---
 
