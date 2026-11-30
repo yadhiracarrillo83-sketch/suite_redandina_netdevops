@@ -1,0 +1,70 @@
+RED-ANDINA TELECOM - EVIDENCIA 5
+Coleccion RedAndina_NOC_Collection ejecutada con Newman (3 peticiones, 200 OK)
+Generado: 2026-11-30 09:59:32
+
+=== EJECUCION DE LA COLECCION POSTMAN ===
+﻿newman
+
+RedAndina_NOC_Collection
+
+→ 01 - GET Consulta de estado de sede
+  GET https://httpbin.org/get?sede=Huaraz&router=RTR-CORE-HUARAZ [200 OK, 838B, 361ms]
+  √  HTTP 200 OK
+  √  Bearer Token enviado
+  √  Sede Huaraz en la respuesta
+  √  Router Core en la respuesta
+
+→ 02 - POST Registro de inventario
+  POST https://httpbin.org/post [200 OK, 3.07kB, 103ms]
+  √  HTTP 200 OK
+  √  Bearer Token enviado
+  √  Inventario de 5 routers recibido
+  √  15 loopbacks en el inventario
+
+→ 03 - PUT Actualizacion de estado de enlace
+  PUT https://httpbin.org/put [200 OK, 990B, 102ms]
+  √  HTTP 200 OK
+  √  Bearer Token enviado
+  √  Interfaz Loopback10
+  √  Estado ACTIVO
+
+┌─────────────────────────┬─────────────────────┬────────────────────┐
+│                         │            executed │             failed │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│              iterations │                   1 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│                requests │                   3 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│            test-scripts │                   3 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│      prerequest-scripts │                   0 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│              assertions │                  12 │                  0 │
+├─────────────────────────┴─────────────────────┴────────────────────┤
+│ total run duration: 769ms                                          │
+├────────────────────────────────────────────────────────────────────┤
+│ total data received: 3.98kB (approx)                               │
+├────────────────────────────────────────────────────────────────────┤
+│ average response time: 188ms [min: 102ms, max: 361ms, s.d.: 121ms] │
+└────────────────────────────────────────────────────────────────────┘
+
+=== EJECUCION DEL SCRIPT 05 (envio real a httpbin.org) ===
+﻿====================================================================
+ RED-ANDINA TELECOM - ENVIO DE REPORTE A API (FASE 5 / SCRIPT 05)
+====================================================================
+ Inventario: C:\Users\YADHI PRUDENCIO\Documents\suite_redandina_netdevops\datos\inventario_regional.json
+ Endpoint  : https://httpbin.org/post
+ Routers   : 5
+ Token     : Bearer ****26_Sec
+
+ Enviando POST...
+ [OK] HTTP 200 OK
+ Content-Type: application/json
+ httpbin url : https://httpbin.org/post
+ Authorization recibido: Bearer Bearer_RedAndina_2026_Sec
+ Routers recibidos: 5
+2026-11-30 09:55:46 [INFO] Envio API OK: HTTP 200 a https://httpbin.org/post con 5 routers
+
+--------------------------------------------------------------------
+ Reporte enviado correctamente (200 OK).
+--------------------------------------------------------------------

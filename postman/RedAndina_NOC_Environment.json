@@ -1,0 +1,21 @@
+{
+  "id": "c4e8a1f0-5d2b-4a7c-8e9f-1b3d5c7a9012",
+  "name": "RedAndina_NOC_Environment",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "https://httpbin.org",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "api_token",
+      "value": "Bearer_RedAndina_2026_Sec",
+      "type": "secret",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "_postman_exported_at": "2026-11-30T00:00:00.000Z",
+  "_postman_exported_using": "Postman/11"
+}
